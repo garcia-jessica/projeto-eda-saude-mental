@@ -1,0 +1,12 @@
+Resumo de qualidade dos dados
+============================
+
+Antes do tratamento
+Shape: (1259, 27)
+Duplicatas: 0
+Nulos: {'Timestamp': 0, 'Age': 0, 'Gender': 0, 'Country': 0, 'state': 515, 'self_employed': 18, 'family_history': 0, 'treatment': 0, 'work_interfere': 264, 'no_employees': 0, 'remote_work': 0, 'tech_company': 0, 'benefits': 0, 'care_options': 0, 'wellness_program': 0, 'seek_help': 0, 'anonymity': 0, 'leave': 0, 'mental_health_consequence': 0, 'phys_health_consequence': 0, 'coworkers': 0, 'supervisor': 0, 'mental_health_interview': 0, 'phys_health_interview': 0, 'mental_vs_physical': 0, 'obs_consequence': 0, 'comments': 1095}
+
+Depois do tratamento
+Shape: (1251, 26)
+Duplicatas: 0
+Nulos: {'data_resposta': 0, 'idade': 0, 'genero': 0, 'pais': 0, 'autonomo': 0, 'historico_familiar': 0, 'tratamento': 0, 'interfere_trabalho': 0, 'num_funcionarios': 0, 'trabalho_remoto': 0, 'empresa_tecnologia': 0, 'beneficios': 0, 'opcoes_cuidado': 0, 'programa_bem_estar': 0, 'busca_ajuda': 0, 'anonimato': 0, 'licenca_medica': 0, 'consequencia_saude_mental': 0, 'consequencia_saude_fisica': 0, 'colegas': 0, 'supervisor': 0, 'entrevista_saude_mental': 0, 'entrevista_saude_fisica': 0, 'saude_mental_vs_fisica': 0, 'observou_consequencia': 0, 'faixa_etaria': 0}
